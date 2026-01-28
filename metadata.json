@@ -1,0 +1,8 @@
+{
+  "name": "TV PLUS - Ultimate Cinema",
+  "description": "Premium cinematic streaming for Mobile and TV. Supporting HLS, DASH, and Live events with a focus-friendly interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
